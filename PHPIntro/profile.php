@@ -1,5 +1,5 @@
 <?php
-$name = "Prashant";
+$name = "Asmita";
 $age = 21;
 $address = "Nepal";
 $course = "BCA";
